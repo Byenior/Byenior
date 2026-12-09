@@ -1,13 +1,28 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2000&pause=1000&color=9323BD&center=true&vCenter=true&width=800&lines=VSCode;windows+%2B+R++%3D%3E+'cmd'+%3D%3E+'code+.';Index.html;!+%2B+enter+%3D%3E+%3C!DOCTYPE+html%3E;CSS+;+%3Clink+href%3D%22filename.css%22++rel%3D%22stylesheet%22%3E;%3C%2Fhead%3E;Javascript+;%3Cscript+href%3D%22filename.js%22%3E%3C%2Fscript%3E;%3C%2Fbody%3E)](https://git.io/typing-svg)
+<div align="center">
 
+<img src="assets/banner.svg" alt="banner" width="100%" />
 
+<img src="assets/divider.svg" alt="" width="100%" />
 
+<img src="assets/profile-card.svg" alt="About me" width="100%" />
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Byenior)](https://github.com/anuraghazra/github-readme-stats)
+<img src="assets/divider.svg" alt="" width="100%" />
 
+<img src="assets/top8.svg" alt="My Top 8 Tech" width="100%" />
 
+<img src="assets/divider.svg" alt="" width="100%" />
 
-![](https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg)
+### ✦ guestbook ✦
 
-  
-![](https://komarev.com/ghpvc/?username=Byenior&color=blueviolet)
+**0 comments** — be the first to sign my page!! 💌
+
+[![sign my guestbook](https://img.shields.io/badge/%E2%9C%8D%EF%B8%8F-sign%20my%20guestbook-ff4fa3?style=for-the-badge&labelColor=7a1fa2)](https://github.com/Byenior/Byenior/issues/new)
+[![add me](https://img.shields.io/badge/%E2%9C%A8-add%20me%20to%20your%20top%208-ffb300?style=for-the-badge&labelColor=7a1fa2)](https://github.com/Byenior?tab=followers)
+
+<br>
+
+![visitors](https://komarev.com/ghpvc/?username=Byenior&label=you+are+visitor+%23&color=ff4fa3&style=for-the-badge)
+
+<sub>~ xoxo · thx 4 stopping by · pls don't forget 2 sign my guestbook ~</sub>
+
+</div>
