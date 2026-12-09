@@ -4,7 +4,28 @@
 
 <img src="assets/divider.svg" alt="" width="100%" />
 
-<img src="assets/profile-card.svg" alt="About me" width="100%" />
+<img src="assets/about-header.svg" alt="About me" width="100%" />
+
+<!-- ✏️ แก้ข้อความด้านล่างนี้ได้เลยตรงๆ (แก้ที่ README.md บน GitHub ได้เลย) -->
+<table>
+<tr>
+<td align="center" width="210">
+<img src="https://github.com/Byenior.png?size=200" width="180" alt="Byenior" /><br />
+<b>~ byenior ~</b>
+</td>
+<td>
+<table>
+<tr><td>💖 <b>Name</b></td><td>Nathaphong Wongsri (Byenior)</td></tr>
+<tr><td>😎 <b>Mood</b></td><td>caffeinated &amp; shipping</td></tr>
+<tr><td>🟢 <b>Status</b></td><td>online — come say hi! 👋</td></tr>
+<tr><td>📍 <b>Location</b></td><td>Thailand 🇹🇭</td></tr>
+<tr><td>💻 <b>I do</b></td><td>backend / fullstack engineering</td></tr>
+<tr><td>🎮 <b>Hobbies</b></td><td>games, side projects, learning new stuff</td></tr>
+<tr><td>🛠️ <b>I use</b></td><td>TypeScript, NestJS, React, PostgreSQL</td></tr>
+</table>
+</td>
+</tr>
+</table>
 
 <img src="assets/divider.svg" alt="" width="100%" />
 

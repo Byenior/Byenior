@@ -59,15 +59,14 @@
 <g transform="translate(329,164) scale(0.78)"><path d="M0,-10 L2.6,-2.6 L10,0 L2.6,2.6 L0,10 L-2.6,2.6 L-10,0 L-2.6,-2.6 Z" fill="#ffffff" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="2.7s" begin="2.2s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="rotate" values="0;90" dur="2.7s" begin="2.2s" repeatCount="indefinite"/></path></g>
 <g transform="translate(161,150) scale(1.08)"><path d="M0,-10 L2.6,-2.6 L10,0 L2.6,2.6 L0,10 L-2.6,2.6 L-10,0 L-2.6,-2.6 Z" fill="#ff9ee6" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="1.9s" begin="1.7s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="rotate" values="0;90" dur="1.9s" begin="1.7s" repeatCount="indefinite"/></path></g>
 <g transform="translate(773,59) scale(1.50)"><path d="M0,-10 L2.6,-2.6 L10,0 L2.6,2.6 L0,10 L-2.6,2.6 L-10,0 L-2.6,-2.6 Z" fill="#ffe14d" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="1.7s" begin="1.3s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="rotate" values="0;90" dur="1.7s" begin="1.3s" repeatCount="indefinite"/></path></g>
-<text x="450.0" y="54" text-anchor="middle" font-family="'Comic Sans MS','Thonburi','Tahoma','Noto Sans Thai',sans-serif" font-size="22" font-weight="700" fill="#ffe14d">&#9888; คุณอาจจะมาผิดเพจ แนะนำให้ไปค้นชื่ออีกรอบ &#9888;<animate attributeName="opacity" values="1;0.55;1" dur="1.4s" repeatCount="indefinite"/></text>
-<text x="450.0" y="128" text-anchor="middle" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Trebuchet MS',sans-serif" font-size="66" font-weight="900" fill="url(#rb)" stroke="#1b0836" stroke-width="2.5" paint-order="stroke" filter="url(#glow)">Nathaphong
+<text x="450.0" y="112" text-anchor="middle" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Trebuchet MS',sans-serif" font-size="66" font-weight="900" fill="url(#rb)" stroke="#1b0836" stroke-width="2.5" paint-order="stroke" filter="url(#glow)">Nathaphong
   <animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" dur="2.4s" repeatCount="indefinite"/>
 </text>
-<text x="450.0" y="176" text-anchor="middle" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Trebuchet MS',sans-serif" font-size="24" fill="#ffffff">&#9733; backend / fullstack dev &#9733;</text>
+<text x="450.0" y="160" text-anchor="middle" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Trebuchet MS',sans-serif" font-size="24" fill="#ffffff">&#9733; backend / fullstack dev &#9733;</text>
 <rect x="0" y="206" width="900" height="34" fill="#000000" opacity="0.55"/>
 <g clip-path="url(#strip)">
   <text y="229" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Trebuchet MS',sans-serif" font-size="17" fill="#7df9ff">
-    &#9733; mood: caffeinated &#9733; status: pls don't disturb, compiling... &#9733; sign my guestbook!! &#9733; add me to ur top 8 &#9733; xoxo
+    &#9733; mood: caffeinated &#9733; status: online, come say hi! &#9733; sign my guestbook!! &#9733; add me to ur top 8 &#9733; xoxo
     <animateTransform attributeName="transform" type="translate" from="900" to="-1500" dur="26s" repeatCount="indefinite"/>
   </text>
 </g>
